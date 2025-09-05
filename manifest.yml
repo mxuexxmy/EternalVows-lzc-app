@@ -1,0 +1,23 @@
+lzc-sdk-version: "0.1"
+name: Eternal Vows
+package: xyz.mxue.app.eternalvows
+version: 0.0.1
+description: 可定制的婚礼网站模板，用于分享活动信息
+homepage: https://github.com/jacoknapp/EternalVows
+author: jacoknapp
+application:
+  subdomain: eternalvows
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://wedding.xyz.mxue.app.eternalvows.lzcapp:5500/
+services:
+  wedding:
+    image: registry.lazycat.cloud/mxuexxmy/jacoknapp/eternalvows:ab28644e7278e6e1
+    environment:
+      - PORT=5500
+    binds:
+      - /lzcapp/var/config:/app/config

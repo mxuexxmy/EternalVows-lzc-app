@@ -1,0 +1,30 @@
+{
+  "name": "Eternal Vows",
+  "package": "xyz.mxue.app.eternalvows",
+  "description": "可定制的婚礼网站模板，用于分享活动信息",
+  "homepage": "https://github.com/jacoknapp/EternalVows",
+  "author": "jacoknapp",
+  "app_features": [],
+  "subdomain": "eternalvows",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "wedding_5500_5500": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_ghcr.io_jacoknapp_eternalvows_latest": {
+    "originalImage": "ghcr.io/jacoknapp/eternalvows:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/jacoknapp/eternalvows:ab28644e7278e6e1",
+    "timestamp": "2025-09-05T13:18:06.178Z"
+  },
+  "wedding_volume_/app/config_action": "emptyDir",
+  "wedding_volume_/app/config_location": "app_data"
+}

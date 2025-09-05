@@ -1,0 +1,9 @@
+services:
+  wedding:
+    image: ghcr.io/jacoknapp/eternalvows:latest
+    ports:
+      - "5500:5500"
+    environment:
+      - PORT=5500
+    volumes:
+      - ./config:/app/config
